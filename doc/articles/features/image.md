@@ -12,7 +12,7 @@ This page details the specific aspects of the `Image` control for Uno Platform. 
 
 ## Support for `ms-appdata`
 
-[`ms-appdata:///`](hhttps://learn.microsoft.com/windows/uwp/app-resources/uri-schemes#path-ms-appdata) supports reading content from the some known folders of an app.
+[`ms-appdata:///`](https://learn.microsoft.com/windows/uwp/app-resources/uri-schemes#path-ms-appdata) supports reading content from the some known folders of an app.
 
 For instance, these are paths which can be used to show images:
 
