@@ -250,7 +250,7 @@ public App()
 
 ## `ApplicationData`
 
-On Skia Desktop targets, it is possible to override the default `ApplicationData` folder locations using `WinRTFeatureConfiguration.ApplicationData` properties. For more information, see [related docs here](/articles/features/applicationdata.md#data-location-on-skia-desktop)
+On Skia Desktop targets, it is possible to override the default `ApplicationData` folder locations using `WinRTFeatureConfiguration.ApplicationData` properties. For more information, see [related docs here](features/applicationdata.md#data-location-on-skia-desktop)
 
 ## Additional content folders (Skia)
 
