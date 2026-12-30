@@ -87,4 +87,4 @@ application theme — and updates when that theme changes or the content is repl
 - Windows system backdrops (developer guidance): https://learn.microsoft.com/en-us/windows/apps/develop/ui/system-backdrops
 - Mica design guidance: https://learn.microsoft.com/en-us/windows/apps/design/style/mica
 
-[!include[getting-help](includes/getting-help.md)]
+[!include[getting-help](../includes/getting-help.md)]
